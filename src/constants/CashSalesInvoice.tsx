@@ -182,7 +182,6 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
     "ELSA",
     "KATI",
     // "DSMTG",
-    "VILLA",
     "MARD",
     "TRINI2",
     "MOLS",
@@ -366,7 +365,7 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
     "DSMPO",
   ];
 
-  const obbusSiOldSizeData = ["TACU", "DIGOS"];
+  const obbusSiOldSizeData = ["TACU", "DIGOS", "VILLA"];
 
   //FELY
   const felyCsiNewSizeData = [];
