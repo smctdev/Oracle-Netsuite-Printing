@@ -47,7 +47,7 @@ const DSMRemigio2: React.FC<PrintPageProps> = ({ data }) => {
           )}
         </p>
       </div>
-      <div className="flex w-full mt-[3.8267716539px]">
+      <div className="flex w-full mt-[15.8267716539px]">
         <div className="w-[600.94488189px]">
           <p className="pl-[249.4488189px]">
             {data[1]?.[CR_AmountInWords] || (
@@ -78,7 +78,7 @@ const DSMRemigio2: React.FC<PrintPageProps> = ({ data }) => {
         </p>
       </div>
 
-      <div className="w-[782.36220472px] pl-[566.92913386px] mt-[15.7952755906px] text-[11px]">
+      <div className="w-[782.36220472px] pl-[566.92913386px] mt-[8.7952755906px] text-[11px]">
         <p className="text-center w-[170.07874016px]">
           {data[1]?.[CR_PartnerName] || (
             <span className="opacity-0">No data</span>
