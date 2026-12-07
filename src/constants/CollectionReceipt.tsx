@@ -142,6 +142,7 @@ import DSMBalas from "@/utils/collectionreceipt/global/fdl/new/dsm/DSMBalas";
 import DSMElsa from "@/utils/collectionreceipt/global/fdl/new/dsm/DSMElsa";
 import IloIlo from "@/utils/collectionreceipt/global/celrose/old/dsm/ilo-ilo";
 import DSMLahug from "@/utils/collectionreceipt/global/fdl/old/dsm/DSMLahug";
+import DSMRemigio2 from "@/utils/collectionreceipt/global/fdl/old/dsm/DSMRemigio2";
 
 //import Argao from "@/utils/collectionreceipt/global/fdl/old/dsm/Argao";
 
@@ -324,7 +325,6 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     "DSMD",
     "KABA",
     "DSMBL",
-    "REMI2",
   ];
 
   const fdlOrNewSizeData = [];
@@ -685,6 +685,8 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
       return <DSMElsa data={data} />;
     case "ILOI" === user?.branchCode:
       return <IloIlo data={data} />;
+    case "REMI2" === user?.branchCode:
+      return <DSMRemigio2 data={data} />;
 
     default:
       return (
