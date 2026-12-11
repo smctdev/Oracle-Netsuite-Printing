@@ -285,6 +285,7 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     "AURO",
     "DSMK",
     "VETH",
+    "CAMH",
   ];
 
   const fdlOrOldSizeData = [
@@ -495,8 +496,8 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     //   return <Dipolog2 data={data} />;
     // case "MOLH" === user?.branchCode:
     //   return <HDMolave data={data} />; //OR
-    case "CAMH" === user?.branchCode:
-      return <HDCamino data={data} />; //OR
+    // case "CAMH" === user?.branchCode:
+    //   return <HDCamino data={data} />; //OR
     // case "OZAH" === user?.branchCode:
     //   return <HDOzamiz data={data} />; //OR
     // case "VETH" === user?.branchCode:
