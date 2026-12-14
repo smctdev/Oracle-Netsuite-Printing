@@ -339,6 +339,7 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
     "MARD",
     "CALD",
      "SLIL",
+     "MEDE",
   ];
 
   const fdlSiOldSizeData = ["DAPI", "TANZ", "BONI", "VITA"];
@@ -557,8 +558,8 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
       return <SMCTCarcar data={data} />;
     case "CALI" === user?.branchCode:
       return <SMCTCalinan data={data} />;
-    case "MEDE" === user?.branchCode:
-      return <DSMMedellin data={data} />;
+    // case "MEDE" === user?.branchCode:
+    //   return <DSMMedellin data={data} />;
     case "MOLD2" === user?.branchCode:
       return <DAPMolave2 data={data} />;
     case "CARMO" === user?.branchCode:
