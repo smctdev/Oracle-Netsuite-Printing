@@ -288,6 +288,7 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     "CAMH",
     "ALCOY",
     "BOGO",
+    "OROH2",
   ];
 
   const fdlOrOldSizeData = [
@@ -319,7 +320,6 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     "DSMDM",
     "JIMEDSM",
     "AKLA",
-    "OROH2",
     "BUUD",
     "NUND2",
     "DSMD2",
