@@ -593,8 +593,10 @@ export default function Page() {
       );
 
       const itemToStore = stringData.filter(
-        (item) => !item.includes("Delivery/Towing Income (Add Back)"),
-      );
+      (item) =>
+        !item.includes("Delivery/Towing Income (Add Back)") &&
+        !item.includes("Shop Income Parts & Materials - Addback"),
+    );
 
       setExcelData(itemToStore);
 
