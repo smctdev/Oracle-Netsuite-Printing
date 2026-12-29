@@ -180,7 +180,6 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
     "RIZD",
     "BALI",
     "ELSA",
-    "KATI",
     // "DSMTG",
     "MARD",
     "TRINI2",
@@ -631,6 +630,8 @@ const CashSalesInvoice: React.FC<PrintPageProps> = ({ data }) => {
     case "TANZ2" === user?.branchCode:
       return <SMCTTanza2 data={data} />;
     case "BAYB" === user?.branchCode:
+      return <SMCTBaybay data={data} />;
+    case "KATI" === user?.branchCode:
       return <SMCTBaybay data={data} />;
 
     default:
